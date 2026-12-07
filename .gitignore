@@ -1,4 +1,14 @@
-# Archivos personales: no subir al repositorio público
-linkedin-acerca-de-anterior.txt
-*.bak
+﻿node_modules/
+*.jks
+*.keystore
+*.p12
+*.pem
+*.b64
+.env
+.env.*
+clave-firma-NO-SUBIR/
+dist/
+build/
+.vscode/
 Thumbs.db
+desktop.ini
